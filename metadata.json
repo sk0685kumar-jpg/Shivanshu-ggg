@@ -1,0 +1,6 @@
+{
+  "name": "Shivam",
+  "description": "IAIO (Indian AI Organisation) — AI study assistant chatbot created by SHIVANSHU for Class 1 to 12 students across CBSE, UP, and ICSE boards in Hindi and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

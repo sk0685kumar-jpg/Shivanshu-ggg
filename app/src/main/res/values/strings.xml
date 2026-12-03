@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Shivam</string>
+    <string name="brand_short_name">IAIO</string>
+    <string name="brand_full_name">Indian AI Organisation</string>
+    <string name="creator_credit">Created by SHIVANSHU</string>
+    <string name="creator_exact_answer">मुझे SHIVANSHU ने बनाया है। मेरा नाम IAIO है और मेरा पूरा नाम Indian AI Organisation है।</string>
+    <string name="welcome_title">Namaste! I am Shivam</string>
+    <string name="welcome_subtitle">IAIO (Indian AI Organisation) • Class 1 to 12 Study Companion</string>
+    <string name="new_chat">New Chat</string>
+    <string name="chat_history">Chat History</string>
+    <string name="no_chats_yet">No saved chats yet. Ask a question to begin!</string>
+    <string name="ask_placeholder">Ask anything (Hindi / English)…</string>
+    <string name="listening_placeholder">Listening… speak in Hindi or English</string>
+    <string name="thinking_label">IAIO is thinking…</string>
+    <string name="searching_web_label">Searching live web sources…</string>
+    <string name="copy_answer">Copy</string>
+    <string name="copied_feedback">Copied</string>
+    <string name="regenerate_answer">Regenerate</string>
+    <string name="listen_answer">Listen</string>
+    <string name="stop_listening_tts">Stop</string>
+    <string name="web_search_label">Web Search</string>
+    <string name="voice_mode_label">Voice Mode</string>
+    <string name="study_profile_label">Study Profile</string>
+    <string name="attach_gallery">Photo Library</string>
+    <string name="attach_camera">Take Photo</string>
+    <string name="clear_image">Remove image</string>
+    <string name="sources_title">Reliable Web Sources</string>
+    <string name="search_unavailable_notice">Live web search was unavailable; answered from IAIO knowledge.</string>
+    <string name="mic_permission_denied">Microphone permission is required for voice conversation.</string>
+    <string name="camera_permission_denied">Camera permission is required to capture textbook photos.</string>
+    <string name="delete_chat">Delete chat</string>
+    <string name="theme_label">Appearance</string>
+    <string name="about_iaio">About IAIO</string>
+    <string name="api_key_option">API Key Settings</string>
+    <string name="api_key_settings_title">Gemini API Key</string>
+    <string name="api_key_settings_subtitle">Use built-in IAIO AI or enter your own Gemini API key</string>
+</resources>
